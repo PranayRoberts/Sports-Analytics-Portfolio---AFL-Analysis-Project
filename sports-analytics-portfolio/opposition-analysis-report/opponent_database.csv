@@ -1,0 +1,11 @@
+Opponent,Strength,Weakness,Avg_Clearances,Avg_Inside50,Avg_Disposals,Dominant_Player,Key_Weakness
+Melbourne,MidfieldDominance,TransitionDefense,41,46,358,Clayton Oliver,SlowDefensiveTransition
+Richmond,ContestPossession,ClearanceExecution,44,48,367,Dustin Martin,LowSetPieceExecution
+Brisbane Lions,MidfieldDominance,HighTurnovers,51,57,392,Lachie Neale,TurnoverProne
+Sydney Swans,DefensiveIntensity,AttackingEfficiency,39,42,345,Isaac Heeney,Inefficient ForwardExecution
+Geelong Cats,BalancedPlay,YouthInexperience,48,53,380,Patrick Dangerfield,YoungSquadInexperience
+West Coast Eagles,DefensiveIntensity,GroundBall,38,41,340,Luke Shuey,GroundBallWork
+Hawthorn Hawks,HighPressure,Consistency,43,47,365,Tom Mitchell,InconsistentPerformance
+Essendon Bombers,MidfieldDominance,InjuryDepth,42,49,374,Darcy Parish,InjuryVulnerability
+GoldCoast Titans,HighPressure,TravelFatigue,37,39,335,Suns Player,TravelAttrition
+StKilda Saints,DefensiveIntensity,Inconsistent,40,44,352,Jack Steele,SeasonalInconsistency

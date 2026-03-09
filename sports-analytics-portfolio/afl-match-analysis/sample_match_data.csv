@@ -1,0 +1,26 @@
+Team,Opponent,Round,Year,Clearances,Inside50,DisposalsTotal,MarksInside50,Tackles,ContestPossessions,Supersonicainbetweens,Win
+Collingwood,Melbourne,1,2026,45,52,380,25,95,152,18,1
+Carlton,Richmond,1,2026,38,48,365,22,88,140,16,0
+Brisbane Lions,Sydney,1,2026,52,58,395,28,92,158,20,1
+Essendon,Hawthorn,1,2026,42,50,375,24,90,145,17,1
+Geelong,West Coast,1,2026,48,55,385,26,94,155,19,0
+Melbourne,Collingwood,2,2026,39,45,355,21,87,138,15,0
+Richmond,Carlton,2,2026,51,56,390,27,96,160,21,1
+Sydney,Brisbane Lions,2,2026,44,49,370,23,91,148,18,0
+Hawthorn,Essendon,2,2026,46,51,378,25,93,152,19,1
+West Coast,Geelong,2,2026,40,47,358,22,86,142,16,0
+Collingwood,Richmond,3,2026,50,54,382,26,95,157,20,1
+Melbourne,Sydney,3,2026,43,48,368,23,89,144,17,0
+Carlton,Brisbane Lions,3,2026,47,52,376,25,92,150,18,1
+Essendon,West Coast,3,2026,41,46,362,21,88,141,15,0
+Geelong,Hawthorn,3,2026,49,53,380,27,94,153,19,1
+Richmond,Melbourne,4,2026,38,44,352,20,85,135,14,0
+Brisbane Lions,Collingwood,4,2026,54,59,400,29,98,165,22,1
+Sydney,Carlton,4,2026,45,50,375,24,91,149,18,0
+Hawthorn,Essendon,4,2026,42,49,368,23,90,146,17,1
+West Coast,Geelong,4,2026,46,51,378,25,93,151,19,0
+Collingwood,Hawthorn,5,2026,51,56,388,27,96,159,21,1
+Melbourne,Essendon,5,2026,40,46,360,22,87,140,16,0
+Carlton,West Coast,5,2026,48,53,380,26,94,154,20,1
+Richmond,Brisbane Lions,5,2026,43,48,370,23,89,145,17,0
+Sydney,Geelong,5,2026,47,52,376,25,92,150,18,1
