@@ -1,16 +1,16 @@
 # Sports Analytics Portfolio - AFL Analysis Project
 
-## 📊 Project Overview
+## Project Overview
 
 A comprehensive sports analytics portfolio demonstrating data analysis, visualization, and strategic insight generation for Australian Football League (AFL) operations. This portfolio includes three practical projects that showcase the skills required for analytics roles at professional sports clubs like **Collingwood Football Club**, **Brisbane Lions**, and **Geelong Cats**.
 
-**Portfolio Status:** ✅ Complete | **Last Updated:** March 2026
+**Portfolio Status:** Complete | **Last Updated:** March 2026
 
 ---
 
-## 🎯 Three Core Projects
+## Three Core Projects
 
-### 📈 **Project 1: AFL Match Performance Analysis**
+### Project 1: AFL Match Performance Analysis
 **Location:** `afl-match-analysis/`
 
 Analyzes match statistics to identify which performance metrics most strongly correlate with winning.
@@ -39,7 +39,7 @@ python match_analysis.py
 
 ---
 
-### 👥 **Project 2: Player Performance Dashboard**
+### Project 2: Player Performance Dashboard
 **Location:** `player-performance-dashboard/`
 
 Individual player analysis with role classification and benchmarking.
@@ -71,7 +71,7 @@ python player_dashboard.py
 
 ---
 
-### 🎲 **Project 3: Opposition Analysis & Match Preview Report**
+### Project 3: Opposition Analysis & Match Preview Report
 **Location:** `opposition-analysis-report/`
 
 Strategic opposition profiling system for match preparation.
@@ -103,7 +103,7 @@ python match_preview_generator.py
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.8+
@@ -129,7 +129,7 @@ All visualizations are saved as high-resolution PNG files (300 dpi) ready for pr
 
 ---
 
-## 📊 Data Sources
+## Data Sources
 
 ### Current Configuration
 This portfolio uses **sample data** for demonstration. To connect real AFL data:
@@ -161,39 +161,39 @@ analysis_results = data.groupby('Win')[['Clearances', 'Inside50']].mean()
 
 ---
 
-## 🎓 Skills Demonstrated
+## Skills Demonstrated
 
 ### Data Analysis
-- ✅ Exploratory Data Analysis (EDA)
-- ✅ Descriptive Statistics
-- ✅ Correlation Analysis
-- ✅ Hypothesis Testing (t-tests)
-- ✅ Performance Benchmarking
+- Exploratory Data Analysis (EDA)
+- Descriptive Statistics
+- Correlation Analysis
+- Hypothesis Testing (t-tests)
+- Performance Benchmarking
 
 ### Visualization
-- ✅ Multi-panel dashboards
-- ✅ Scatter plots with trend lines
-- ✅ Bar charts and comparisons
-- ✅ Heatmaps and distribution plots
-- ✅ Professional chart formatting
+- Multi-panel dashboards
+- Scatter plots with trend lines
+- Bar charts and comparisons
+- Heatmaps and distribution plots
+- Professional chart formatting
 
 ### Strategic Thinking
-- ✅ Opposition scouting reports
-- ✅ Game strategy development
-- ✅ Performance metrics identification
-- ✅ Role-based player profiling
-- ✅ Predictive insights
+- Opposition scouting reports
+- Game strategy development
+- Performance metrics identification
+- Role-based player profiling
+- Predictive insights
 
 ### Programming
-- ✅ Python (pandas, matplotlib, numpy)
-- ✅ Data manipulation and cleaning
-- ✅ Automated report generation
-- ✅ Statistical analysis
-- ✅ Code documentation
+- Python (pandas, matplotlib, numpy)
+- Data manipulation and cleaning
+- Automated report generation
+- Statistical analysis
+- Code documentation
 
 ---
 
-## 💡 Key Insights for AFL Clubs
+## Key Insights for AFL Clubs
 
 ### Winning Performance Metrics
 1. **Territory Control** - Inside 50 entries are the strongest predictor
@@ -215,7 +215,7 @@ analysis_results = data.groupby('Win')[['Clearances', 'Inside50']].mean()
 
 ---
 
-## 📋 Project Structure
+## Project Structure
 
 ```
 sports-analytics-portfolio/
@@ -248,21 +248,21 @@ sports-analytics-portfolio/
 
 ---
 
-## 🎯 How This Helps Your AFL Career
+## How This Helps Your AFL Career
 
 ### For Job Applications
-✅ Demonstrates practical analytics capability  
-✅ Shows understanding of AFL game strategy  
-✅ Professional visualization and reporting  
-✅ Code quality and documentation  
-✅ Business insight generation  
+- Demonstrates practical analytics capability
+- Shows understanding of AFL game strategy
+- Professional visualization and reporting
+- Code quality and documentation
+- Business insight generation
 
 ### For Club Operations
-✅ Ready-to-use frameworks for game analysis  
-✅ Automated opposition scouting  
-✅ Player performance benchmarking  
-✅ Strategic decision support  
-✅ Scalable to real game data  
+- Ready-to-use frameworks for game analysis
+- Automated opposition scouting
+- Player performance benchmarking
+- Strategic decision support
+- Scalable to real game data  
 
 ### For Interviews
 "I've built three analytics projects that mirror work you'd do at your club:
@@ -274,7 +274,7 @@ All with professional visualizations and documented insights."
 
 ---
 
-## 🔧 Customization Guide
+## Customization Guide
 
 ### Adding New Teams
 ```python
@@ -305,7 +305,7 @@ python match_preview_generator.py
 
 ---
 
-## 📚 Resources for Further Learning
+## Resources for Further Learning
 
 ### AFL Analytics
 - AFL Tables (afltables.com) - Explore real data
@@ -325,7 +325,7 @@ python match_preview_generator.py
 
 ---
 
-## ✨ Portfolio Presentation Tips
+## Portfolio Presentation Tips
 
 ### For GitHub/Portfolio Sites
 1. Create high-quality README (this file)
@@ -348,7 +348,7 @@ python match_preview_generator.py
 
 ---
 
-## 📝 License & Attribution
+## License & Attribution
 
 This portfolio project uses sample data for educational purposes. When using real AFL data:
 - Attribute AFL Tables (afltables.com)
@@ -357,7 +357,7 @@ This portfolio project uses sample data for educational purposes. When using rea
 
 ---
 
-## 🤝 Contributing & Feedback
+## Contributing & Feedback
 
 Have questions or improvements?
 1. Check the project READMEs in each folder
@@ -367,19 +367,19 @@ Have questions or improvements?
 
 ---
 
-## 🚀 Next Steps
+## Next Steps
 
-1. **✅ Install requirements**: `pip install -r requirements.txt`
-2. **✅ Run all projects**: See Quick Start section
-3. **✅ Review outputs**: Check generated PNG files
-4. **✅ Read insights**: Open each project's README/insights
-5. **✅ Customize**: Adapt for your specific use case
-6. **✅ Share portfolio**: Upload to GitHub with this README
+1. **Install requirements**: `pip install -r requirements.txt`
+2. **Run all projects**: See Quick Start section
+3. **Review outputs**: Check generated PNG files
+4. **Read insights**: Open each project's README/insights
+5. **Customize**: Adapt for your specific use case
+6. **Share portfolio**: Upload to GitHub with this README
 
 ---
 
-**Built for aspiring sports analytics professionals** 📊⚽  
-**Ready for AFL club operations** 🏆
+**Built for aspiring sports analytics professionals**
+**Ready for AFL club operations**
 
 ---
 
