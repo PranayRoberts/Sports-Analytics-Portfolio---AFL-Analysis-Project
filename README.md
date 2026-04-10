@@ -246,34 +246,6 @@ sports-analytics-portfolio/
     └── opposition_analysis_dashboard.png
 ```
 
----
-
-## How This Helps Your AFL Career
-
-### For Job Applications
-- Demonstrates practical analytics capability
-- Shows understanding of AFL game strategy
-- Professional visualization and reporting
-- Code quality and documentation
-- Business insight generation
-
-### For Club Operations
-- Ready-to-use frameworks for game analysis
-- Automated opposition scouting
-- Player performance benchmarking
-- Strategic decision support
-- Scalable to real game data  
-
-### For Interviews
-"I've built three analytics projects that mirror work you'd do at your club:
-1. I identify which stats drive wins using statistical testing
-2. I profile individual players with role-specific benchmarks
-3. I generate opposition match previews with tactical strategies
-
-All with professional visualizations and documented insights."
-
----
-
 ## Customization Guide
 
 ### Adding New Teams
@@ -322,29 +294,6 @@ python match_preview_generator.py
 - AFL official site - Rules and league info
 - Team websites - Current operations
 - Coaching forums - Industry insights
-
----
-
-## Portfolio Presentation Tips
-
-### For GitHub/Portfolio Sites
-1. Create high-quality README (this file)
-2. Include generated visualizations
-3. Provide clear run instructions
-4. Document insights and findings
-5. Link to AFL Tables data source
-
-### For Club Submissions
-1. PDF slide deck with top 3 insights
-2. Interactive dashboards (can add with Streamlit/Dash)
-3. Sample opposition report for real opponent
-4. Code samples showing analysis quality
-
-### For Interviews
-1. Prepare to explain methodology
-2. Discuss how you'd handle real data
-3. Talk about scaling to 100+ teams/players
-4. Show strategic thinking beyond just analytics
 
 ---
 
